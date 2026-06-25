@@ -1,0 +1,6 @@
+{
+  "name": "Sales & Distribution Audit Analytics",
+  "description": "An enterprise-grade Sales and Distribution Audit Analytics platform featuring price master audits, unauthorized discount detection, dispatch reconciliation, dormant customer risk profiling, and AI-driven insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
